@@ -254,8 +254,8 @@ Execution steps:
 
      ```bash
      go install cuelang.org/go/cmd/cue@latest
-     cue vet -c -d '#ThreatCatalog' github.com/gemaraproj/gemara@v1.6.0 threats.yaml
-     cue vet -c -d '#CapabilityCatalog' github.com/gemaraproj/gemara@v1.6.0 capabilities.yaml
+     cue vet -c -d '#ThreatCatalog' github.com/gemaraproj/gemara@v1.latest threats.yaml
+     cue vet -c -d '#CapabilityCatalog' github.com/gemaraproj/gemara@v1.latest capabilities.yaml
      ```
 
 6. **Next Steps** — After validation succeeds:

@@ -260,7 +260,7 @@ Execution steps:
 
      ```bash
      go install cuelang.org/go/cmd/cue@latest
-     cue vet -c -d '#RiskCatalog' github.com/gemaraproj/gemara@v1.6.0 risks.yaml
+     cue vet -c -d '#RiskCatalog' github.com/gemaraproj/gemara@v1.latest risks.yaml
      ```
 
 6. **Next Steps** — After validation succeeds:

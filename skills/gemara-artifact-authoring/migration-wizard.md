@@ -84,9 +84,9 @@ Execution steps:
    2. Validate locally against the v1 schema, running the line for each artifact you saved:
       ```bash
       go install cuelang.org/go/cmd/cue@latest
-      cue vet -c -d '#ThreatCatalog' github.com/gemaraproj/gemara@v1.6.0 threats.yaml
-      cue vet -c -d '#ControlCatalog' github.com/gemaraproj/gemara@v1.6.0 controls.yaml
-      cue vet -c -d '#CapabilityCatalog' github.com/gemaraproj/gemara@v1.6.0 capabilities.yaml
+      cue vet -c -d '#ThreatCatalog' github.com/gemaraproj/gemara@v1.latest threats.yaml
+      cue vet -c -d '#ControlCatalog' github.com/gemaraproj/gemara@v1.latest controls.yaml
+      cue vet -c -d '#CapabilityCatalog' github.com/gemaraproj/gemara@v1.latest capabilities.yaml
       ```
    3. **Commit** the migrated artifacts for CI validation.
    4. Review other v0 artifacts in the project that may need migration.

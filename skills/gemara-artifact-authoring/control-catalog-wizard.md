@@ -195,7 +195,7 @@ Execution steps:
 
      ```bash
      go install cuelang.org/go/cmd/cue@latest
-     cue vet -c -d '#ControlCatalog' github.com/gemaraproj/gemara@v1.6.0 controls.yaml
+     cue vet -c -d '#ControlCatalog' github.com/gemaraproj/gemara@v1.latest controls.yaml
      ```
 
 6. **Next Steps** — After validation succeeds:
