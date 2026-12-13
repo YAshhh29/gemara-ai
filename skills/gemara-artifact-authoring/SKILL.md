@@ -18,7 +18,7 @@ Guide users through creating schema-valid Gemara Layer 2 security artifacts. Tri
 
 ## Triage
 
-Perform these three steps before starting any wizard.
+Perform these three steps before starting any wizard. If the user asks to migrate a v0 ThreatCatalog or ControlCatalog, skip triage and the prerequisite check and go straight to migration-wizard.md.
 
 ### Step 1: Scan the repo
 

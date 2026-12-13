@@ -77,8 +77,6 @@ Execution steps:
    |----------|--------|-------|--------|
    | ...      | ...    | ...   | ...    |
 
-   If the target schema version is not yet published, note this and skip validation.
-
 5. **Next Steps** — After approval:
    1. Save the migrated artifacts to the appropriate files.
    2. Validate locally against the v1 schema, running the line for each artifact you saved:
